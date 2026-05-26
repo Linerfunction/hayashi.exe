@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>こーへーのウェブページ</title>
+</head>
+<body style="
+    background-image: linear-gradient(135deg, #FF8C00, #FFD700); 
+    background-attachment: fixed; 
+    margin: 0; 
+    padding: 40px 20px;
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+">
+
+    <!-- ヘッダー（タイトル部分） -->
+    <div style="text-align: center; margin-bottom: 40px; max-width: 600px; width: 100%;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 10px; color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,0.2);">私のすきなもの</h1>
+        <p style="font-size: 1.1rem; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,0.2); margin: 0;">ここでは、私の好きなものを紹介します。</p>
+        <p style="color: #6600CC; font-weight: bold; background: rgba(255,255,255,0.85); display: inline-block; padding: 6px 18px; border-radius: 20px; margin-top: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); font-size: 0.95rem;">
+            これから3つ紹介します。
+        </p>
+    </div>
+
+    <!-- コンテンツエリア -->
+    <div style="max-width: 600px; width: 100%; display: flex; flex-direction: column; gap: 30px;">
+        
+        <!-- 1つ目：野口真大 -->
+        <div style="background: rgba(255, 255, 255, 0.88); padding: 25px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); backdrop-filter: blur(5px);">
+            <h2 style="margin-top: 0; color: #FF8C00; font-size: 1.4rem; border-left: 5px solid #FF8C00; padding-left: 10px;">まず、野口真大についてです。</h2>
+            <p style="line-height: 1.6; font-size: 1rem; margin-bottom: 20px;">基本的にいつも寝ていますが、起きた時には不謹慎なことをたくさん言ってくれるところが好きです。</p>
+            <div style="text-align: center; margin: 20px 0;">
+                <img src="IMG_9836.jpg" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" alt="野口真大">
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://abehiroshi.la.coocan.jp/" style="display: inline-block; background: #6600CC; color: white; text-decoration: none; padding: 10px 24px; border-radius: 8px; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.15); font-size: 0.9rem;">野口真大の詳細はコチラ</a>
+            </div>
+        </div>
+
+        <!-- 2つ目：山口大登 -->
+        <div style="background: rgba(255, 255, 255, 0.88); padding: 25px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); backdrop-filter: blur(5px);">
+            <h2 style="margin-top: 0; color: #FF8C00; font-size: 1.4rem; border-left: 5px solid #FF8C00; padding-left: 10px;">続いては、山口大登についてです。</h2>
+            <p style="line-height: 1.6; font-size: 1rem; margin-bottom: 20px;">あまり特徴があるとは言えない男ですが、にこにこしながらひどいことを言ってくれるところが好きです。</p>
+            <div style="text-align: center; margin-top: 20px;">
+                <img src="IMG_6318.JPG" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" alt="山口大登">
+            </div>
+        </div>
+
+        <!-- 3つ目：別段健太 -->
+        <div style="background: rgba(255, 255, 255, 0.88); padding: 25px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); backdrop-filter: blur(5px);">
+            <h2 style="margin-top: 0; color: #FF8C00; font-size: 1.4rem; border-left: 5px solid #FF8C00; padding-left: 10px;">最後に、我らが別段健太を紹介します。</h2>
+            <p style="line-height: 1.6; font-size: 1rem; margin-bottom: 20px;">彼の愛くるしいぽっこりお腹にはいつも癒されます。</p>
+            <div style="text-align: center; margin-top: 20px;">
+                <img src="IMG_8164.JPG" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);" alt="別段健太">
+            </div>
+        </div>
+
+        <!-- 🔒 パスコード入力エリアと隠しコンテンツ -->
+        <div style="background: rgba(255, 255, 255, 0.88); padding: 25px; border-radius: 16px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); backdrop-filter: blur(5px); text-align: center;">
+            <h2 style="margin-top: 0; color: #333; font-size: 1.2rem; margin-bottom: 15px;">🔒 秘密のコードを入力</h2>
+            
+            <input type="password" id="passInput" placeholder="コードを入力..." style="padding: 10px; font-size: 1rem; border-radius: 6px; border: 1px solid #ccc; width: 60%; max-width: 200px; text-align: center;">
+            <button onclick="checkPassword()" style="padding: 10px 20px; font-size: 1rem; border-radius: 6px; border: none; background: #FF8C00; color: white; font-weight: bold; cursor: pointer; margin-left: 10px;">解除</button>
+            
+            <!-- ここから隠しエリア -->
+            <div id="secretContent" style="display: none; margin-top: 25px; border-top: 2px dashed #FF8C00; padding-top: 25px;">
+                <h3 style="color: #FF4500; margin-top: 0;">🎉 シークレットコンテンツ解禁！</h3>
+                <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 25px;">林ワールドにようこそ🤡🤡</p>
+                
+                <!-- 📸 秘密の画像1枚目 -->
+                <div style="margin-bottom: 25px;">
+                    <img src="IMG_9985.JPG" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);" alt="秘密の画像1">
+                </div>
+
+                <!-- 📸 秘密の画像2枚目 -->
+                <div>
+                    <img src="70219.jpg" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);" alt="秘密の画像2">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- パスコード判定プログラム -->
+    <script>
+        function checkPassword() {
+            var input = document.getElementById("passInput").value;
+            var secret = document.getElementById("secretContent");
+            
+            if (input === "hayashi") {
+                secret.style.display = "block";
+                alert("認証成功！");
+            } else {
+                alert("パスコードが違います。");
+            }
+        }
+    </script>
+
+</body>
+</html>
